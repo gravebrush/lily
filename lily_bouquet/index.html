@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <title>❤︎</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 100%;
+      min-height: 100%;
+      background: #000;
+    }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    video {
+      display: block;
+      width: min(100vw, 540px);
+      height: auto;
+      max-height: 100vh;
+      max-height: 100dvh;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <video autoplay loop muted playsinline controls preload="metadata">
+    <source src="lily_bouquet_final.mp4" type="video/mp4">
+    Tarayıcınız video oynatmayı desteklemiyor.
+  </video>
+</body>
+</html>
